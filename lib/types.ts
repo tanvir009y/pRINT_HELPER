@@ -31,13 +31,13 @@ export interface CanvasItem {
   flipH?: boolean;
   flipV?: boolean;
   locked?: boolean;
+  roundedCorners?: boolean;
+  cardBorder?: boolean;
   opacity: number; // 0.1 to 1
   brightness: number; // 50 to 160 (%)
   contrast: number; // 50 to 180 (%)
   grayscale: boolean;
   crop: CropBox;
-  // Saved per-color deep/fade levels (e.g. { "#dc2626": 150, "#16a34a": 125 })
-  colorEdits?: Record<string, number>;
   // Text specific
   text?: string;
   fontSize?: number;
